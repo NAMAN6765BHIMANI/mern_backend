@@ -1,0 +1,68 @@
+[
+  {
+    "_id": "65f1a0000000000000000001",
+    "fullName": "Ananya Sharma",
+    "email": "ananya.sharma@company.com",
+    "phone": "9876543210",
+    "department": "Operations",
+    "role": "Requester",
+    "UserName": "ananya.sharma",
+    "Password": "scrypt:b6ca8232883285c42c3de9aa07da4352:088f0d20119adf8c1e5608bdf2c8b203bd42c642cc1858e5e3f675586120077792f8f0c994bea5d4dc57d0b45f13b6a26e9aba80083b90797a55db532e533079",
+    "createdAt": "2026-12-14T16:38:27.255Z"
+  },
+  {
+    "_id": "65f1a0000000000000000002",
+    "fullName": "Rohan Patel",
+    "email": "rohan.patel@company.com",
+    "phone": "9876543211",
+    "department": "Administration",
+    "role": "Requester",
+    "UserName": "rohan.patel",
+    "Password": "scrypt:b6ca8232883285c42c3de9aa07da4352:088f0d20119adf8c1e5608bdf2c8b203bd42c642cc1858e5e3f675586120077792f8f0c994bea5d4dc57d0b45f13b6a26e9aba80083b90797a55db532e533079",
+    "createdAt": "2026-12-16T16:38:27.255Z"
+  },
+  {
+    "_id": "65f1a0000000000000000003",
+    "fullName": "Vikram Mehta",
+    "email": "vikram.mehta@company.com",
+    "phone": "9876543212",
+    "department": "IT Support",
+    "role": "HOD",
+    "UserName": "vikram.mehta",
+    "Password": "scrypt:b6ca8232883285c42c3de9aa07da4352:088f0d20119adf8c1e5608bdf2c8b203bd42c642cc1858e5e3f675586120077792f8f0c994bea5d4dc57d0b45f13b6a26e9aba80083b90797a55db532e533079",
+    "createdAt": "2026-12-08T16:38:27.255Z"
+  },
+  {
+    "_id": "65f1a0000000000000000004",
+    "fullName": "Arjun Verma",
+    "email": "arjun.verma@company.com",
+    "phone": "9876543213",
+    "department": "IT Support",
+    "role": "Technician",
+    "UserName": "arjun.verma",
+    "Password": "scrypt:b6ca8232883285c42c3de9aa07da4352:088f0d20119adf8c1e5608bdf2c8b203bd42c642cc1858e5e3f675586120077792f8f0c994bea5d4dc57d0b45f13b6a26e9aba80083b90797a55db532e533079",
+    "createdAt": "2026-12-10T16:38:27.255Z"
+  },
+  {
+    "_id": "65f1a0000000000000000005",
+    "fullName": "Priya Nair",
+    "email": "priya.nair@company.com",
+    "phone": "9876543214",
+    "department": "Maintenance",
+    "role": "Technician",
+    "UserName": "priya.nair",
+    "Password": "scrypt:b6ca8232883285c42c3de9aa07da4352:088f0d20119adf8c1e5608bdf2c8b203bd42c642cc1858e5e3f675586120077792f8f0c994bea5d4dc57d0b45f13b6a26e9aba80083b90797a55db532e533079",
+    "createdAt": "2026-12-12T16:38:27.255Z"
+  },
+  {
+    "_id": "f9438185a6267558af5091e2",
+    "fullName": "naman bhimani",
+    "email": "bhimaninaman2@gmail.com",
+    "phone": "9537047701",
+    "department": "IT Support",
+    "role": "HOD",
+    "UserName": "Naman",
+    "Password": "scrypt:5cb80c98dc2bfa8d77eb4fcb4fb49e92:4e732fc7e06cf8dcc00778825a9deeab66851e570bc374eb084b7fc4d693442cd2a575d55925ae3d61b3c98cb7e99d3db972363331a364e6264aeaef6e5873cf",
+    "createdAt": "2026-12-28T16:57:25.168Z"
+  }
+]
